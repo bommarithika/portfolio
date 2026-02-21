@@ -1,0 +1,22 @@
+{
+    "projects": [
+        {
+            "title": "Agentic Personal Assistant (AI & Automation)",
+            "keyTerms": ["Python", "Gemini 2.0 Flash", "AI Agents", "Automation"],
+            "description": "Developed an autonomous agent using Google’s Python ADK and Gemini 2.0 Flash to automate high-cognition workflows. Integrated specialized toolsets for real-time financial market analysis and automated data structuring. Designed a modular, model-agnostic backend, enabling seamless interchangeability between LLM architectures.",
+            "links": []
+        },
+        {
+            "title": "MFT-Based High-Speed File Archiving System",
+            "keyTerms": ["Java", "NTFS MFT", "High-Performance", "Metadata Extraction"],
+            "description": "Accelerated processing time for 1 million files from 25 hours to 6 minutes (250x speedup) by engineering a high-performance metadata extraction tool. Bypassed high-overhead java.io system calls by implementing Direct NTFS Master File Table (MFT) parsing. Eradicated I/O bottlenecks and network latency by generating centralized metadata dumps.",
+            "links": []
+        },
+        {
+            "title": "Real-Time Chat Application",
+            "keyTerms": ["Python", "Flask", "WebSockets", "MySQL"],
+            "description": "Built a low-latency messaging platform using Flask (Python) and vanilla JavaScript. Enabled instant bi-directional communication using WebSockets. Secured user data and message history via a robust MySQL integration with session-based authentication.",
+            "links": []
+        }
+    ]
+}

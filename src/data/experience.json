@@ -1,0 +1,18 @@
+{
+    "experiences": [
+        {
+            "title": "SDE",
+            "company": "ZL Technologies India",
+            "tenure": "Jul 2023 – Present",
+            "skillsAcquired": ["Java", "Java NIO", "Jenkins", "Docker", "CI/CD", "Backend Optimization"],
+            "description": "Architected a streamlined In-Place Archiving workflow, reducing overall file archiving time by 65% and slashing data transfer payloads by 90%. Engineered an optimized file metadata retrieval system for JP Morgan, achieving a 71% reduction in indexing time by implementing batch system calls via Java NIO. Orchestrated a Jenkins-based CI/CD pipeline to automate 100% of daily builds. Spearheaded containerization strategy by developing optimized Docker images for microservices."
+        },
+        {
+            "title": "Research Intern",
+            "company": "Computer Science Department, IIT Roorkee",
+            "tenure": "May 2022 – Jul 2022",
+            "skillsAcquired": ["Python", "Machine Learning", "KNN", "Random Forest", "Data Analysis"],
+            "description": "Formulated a hybrid ensemble model combining KNN and Random Forest to detect cancerous cells within a dataset of 10,000+ histological images. Attained an 84% binary classification accuracy by mitigating dataset imbalance through stratified sampling and precision-optimized cross-validation tuning."
+        }
+    ]
+}
